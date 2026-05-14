@@ -1,6 +1,6 @@
 // ignore_for_file: constant_identifier_names
 
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:mediasfu_mediasoup_client/src/common/index.dart';
 
 /// The RTP capabilities define what mediasoup or an endpoint can receive at
@@ -572,7 +572,7 @@ class CodecParameters {
     return keys;
   }
 
-  operator [](String key) => toMap()[key];
+  int? operator [](String key) => toMap()[key];
 
   Map<String, int> toMap([bool stereoInMap = false]) {
     return {

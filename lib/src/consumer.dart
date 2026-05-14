@@ -1,7 +1,7 @@
 // ignore_for_file: empty_catches
 
 import 'package:flutter/foundation.dart' show mapEquals;
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 
 import 'package:mediasfu_mediasoup_client/src/common/enhanced_event_emitter.dart';
 import 'package:mediasfu_mediasoup_client/src/common/logger.dart';

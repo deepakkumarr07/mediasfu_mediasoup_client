@@ -10,4 +10,4 @@ export 'package:mediasfu_mediasoup_client/src/rtp_parameters.dart';
 export 'package:mediasfu_mediasoup_client/src/sctp_parameters.dart';
 export 'package:mediasfu_mediasoup_client/src/scalability_modes.dart';
 export 'package:mediasfu_mediasoup_client/src/common/index.dart';
-export 'package:flutter_webrtc/flutter_webrtc.dart';
+export 'package:flutter_webrtc_plus/flutter_webrtc_plus.dart';

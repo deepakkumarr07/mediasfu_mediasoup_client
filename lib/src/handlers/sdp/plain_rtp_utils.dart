@@ -1,6 +1,6 @@
 // ignore_for_file: cast_from_null_always_fails
 
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:mediasfu_mediasoup_client/src/rtp_parameters.dart';
 import 'package:mediasfu_mediasoup_client/src/sdp_object.dart';
 import 'package:mediasfu_mediasoup_client/src/transport.dart';

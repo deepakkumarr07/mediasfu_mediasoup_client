@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:sdp_transform/sdp_transform.dart';
 import 'package:mediasfu_mediasoup_client/src/producer.dart';
 import 'package:mediasfu_mediasoup_client/src/rtp_parameters.dart';

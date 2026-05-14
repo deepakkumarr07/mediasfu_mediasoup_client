@@ -1,6 +1,6 @@
 // ignore_for_file: camel_case_types, prefer_typing_uninitialized_variables, constant_identifier_names
 
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:mediasfu_mediasoup_client/src/producer.dart';
 import 'package:mediasfu_mediasoup_client/src/sctp_parameters.dart';
 import 'package:mediasfu_mediasoup_client/src/transport.dart';
@@ -39,7 +39,7 @@ extension RTCIceCredentialTypeToString on RTCIceCredentialType {
     RTCIceCredentialType.password: 'password',
   };
 
-  operator [](String i) => types[i];
+  RTCIceCredentialType? operator [](String i) => types[i];
   String get value => values[this]!;
 }
 
@@ -59,7 +59,7 @@ extension RTCIceTransportPolicyToString on RTCIceTransportPolicy {
     RTCIceTransportPolicy.relay: 'relay',
   };
 
-  operator [](String i) => types[i];
+  RTCIceTransportPolicy? operator [](String i) => types[i];
   String get value => values[this]!;
 }
 

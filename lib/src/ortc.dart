@@ -1,7 +1,7 @@
 // ignore_for_file: non_constant_identifier_names
 
 import 'package:collection/collection.dart';
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:mediasfu_mediasoup_client/src/rtp_parameters.dart';
 import 'package:mediasfu_mediasoup_client/src/sctp_parameters.dart';
 import 'package:h264_profile_level_id/h264_profile_level_id.dart';

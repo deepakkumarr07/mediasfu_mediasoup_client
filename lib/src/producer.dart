@@ -1,7 +1,7 @@
 // ignore_for_file: curly_braces_in_flow_control_structures, unnecessary_null_comparison, empty_catches
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 
 import 'package:mediasfu_mediasoup_client/src/common/enhanced_event_emitter.dart';
 import 'package:mediasfu_mediasoup_client/src/common/logger.dart';

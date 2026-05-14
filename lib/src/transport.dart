@@ -1,6 +1,6 @@
 // ignore_for_file: curly_braces_in_flow_control_structures, unnecessary_null_comparison, prefer_typing_uninitialized_variables, empty_catches
 
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:mediasfu_mediasoup_client/src/consumer.dart';
 import 'package:mediasfu_mediasoup_client/src/data_consumer.dart';
 import 'package:mediasfu_mediasoup_client/src/data_producer.dart';

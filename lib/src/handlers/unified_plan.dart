@@ -1,7 +1,8 @@
 // ignore_for_file: cast_from_null_always_fails, empty_catches
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter_webrtc/flutter_webrtc.dart';
+import 'package:flutter_webrtc_plus/flutter_webrtc_plus.dart';
+import 'package:webrtc_interface/webrtc_interface.dart';
 import 'package:sdp_transform/sdp_transform.dart';
 import 'package:mediasfu_mediasoup_client/src/ortc.dart';
 import 'package:mediasfu_mediasoup_client/src/scalability_modes.dart';
