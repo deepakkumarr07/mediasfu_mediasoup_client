@@ -191,7 +191,12 @@ class UnifiedPlan extends HandlerInterface {
   @override
   Future<HandlerReceiveResult> receive(HandlerReceiveOptions options) async {
     if (_pc == null) {
-      await Future.delayed(const Duration(milliseconds: 1500));
+      const pollInterval = Duration(milliseconds: 100);
+      const maxWait = Duration(seconds: 10);
+      final deadline = DateTime.now().add(maxWait);
+      while (_pc == null && DateTime.now().isBefore(deadline)) {
+        await Future.delayed(pollInterval);
+      }
     }
     _assertRecvDirection();
 
@@ -522,6 +527,14 @@ class UnifiedPlan extends HandlerInterface {
 
   @override
   Future<HandlerSendResult> send(HandlerSendOptions options) async {
+    if (_pc == null) {
+      const pollInterval = Duration(milliseconds: 100);
+      const maxWait = Duration(seconds: 10);
+      final deadline = DateTime.now().add(maxWait);
+      while (_pc == null && DateTime.now().isBefore(deadline)) {
+        await Future.delayed(pollInterval);
+      }
+    }
     _assertSendRirection();
 
     if (options.encodings.length > 1) {
